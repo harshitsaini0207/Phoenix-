@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", "Orbitron", system-ui, sans-serif;
+  --font-orbitron: "Orbitron", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-obsidian: #050814;
+  --color-ash: #0b1124;
+  --color-inferno-red: #ef4444;
+  --color-inferno-blue: #2563eb;
+  --color-crimson: #e11d48;
+  --color-electric: #38bdf8;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #050814;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Red-Blue Cyber Tech Grid */
+.bg-ember-grid {
+  background-image:
+    linear-gradient(to right, rgba(37, 99, 235, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(239, 68, 68, 0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.text-gradient-fire {
+  background: linear-gradient(125deg, #60a5fa 0%, #38bdf8 26%, #f8fafc 52%, #f87171 75%, #ef4444 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glow-ember {
+  box-shadow: -12px 0 36px -10px rgba(37, 99, 235, 0.45), 12px 0 36px -10px rgba(239, 68, 68, 0.45);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050814;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #2563eb, #ef4444);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
